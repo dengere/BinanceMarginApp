@@ -1,0 +1,16 @@
+bin/
+obj/
+.env
+.env.*
+!.env.example
+
+.vs/
+.vscode/
+
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+.DS_Store
+Thumbs.db
